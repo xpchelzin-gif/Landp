@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100 Receitas - Página de Vendas</title>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2335161163972002');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2335161163972002&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<style>
+  :root{
+    --cream:#fff8ee;
+    --cream-2:#fdeedb;
+    --brown-dark:#2b1810;
+    --brown-mid:#3e2419;
+    --terracotta:#c65d2e;
+    --terracotta-dark:#a44a22;
+    --gold:#e8a33d;
+    --gold-light:#f3c568;
+    --green:#3fa34d;
+    --green-dark:#2f7d3a;
+    --text-dark:#2b1810;
+    --text-light:#fff8ee;
+    --muted:#8a7362;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Segoe UI', Roboto, Arial, sans-serif;
+    background:var(--cream);
+    color:var(--text-dark);
+  }
+  .wrap{
+    max-width:480px;
+    margin:0 auto;
+    background:var(--cream);
+    overflow:hidden;
+  }
+  section{
+    padding:36px 22px;
+  }
+  .dark{
+    background:var(--brown-dark);
+    color:var(--text-light);
+  }
+  .mid{
+    background:var(--brown-mid);
+    color:var(--text-light);
+  }
+  h1,h2,h3{
+    margin:0 0 12px;
+    line-height:1.25;
+  }
+  p{
+    line-height:1.55;
+    margin:0 0 14px;
+  }
+  .badge-box{
+    background:linear-gradient(135deg,var(--terracotta),var(--terracotta-dark));
+    border:2px solid var(--gold);
+    border-radius:var(--radius);
+    padding:22px 18px;
+    text-align:center;
+    color:#fff;
+  }
+  .badge-box h1{
+    font-size:1.5rem;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+  }
+  .sub{
+    text-align:center;
+    font-size:1.02rem;
+    color:var(--brown-mid);
+    margin-top:18px;
+  }
+  .section-title{
+    background:var(--gold);
+    color:var(--brown-dark);
+    text-align:center;
+    font-weight:800;
+    text-transform:uppercase;
+    font-size:1.05rem;
+    padding:14px 14px;
+    border-radius:14px;
+    margin-bottom:18px;
+    border:2px solid var(--terracotta-dark);
+  }
+  .category-list{
+    list-style:none;
+    padding:0;
+    margin:0 0 16px;
+  }
+  .category-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    padding:9px 0;
+    border-bottom:1px solid rgba(43,24,16,0.1);
+    font-size:0.96rem;
+  }
+  .category-list li::before{
+    content:"🍴";
+    flex-shrink:0;
+  }
+  .pill{
+    display:inline-block;
+    background:var(--brown-dark);
+    color:var(--gold-light);
+    font-weight:700;
+    font-size:0.85rem;
+    padding:10px 18px;
+    border-radius:999px;
+    margin:0 auto 4px;
+    text-align:center;
+  }
+  .pill-wrap{text-align:center;}
+  .testimonial-label{
+    background:linear-gradient(135deg,var(--gold),var(--gold-light));
+    color:var(--brown-dark);
+    text-align:center;
+    font-weight:800;
+    font-size:1.1rem;
+    padding:14px;
+    border-radius:14px;
+    margin-bottom:20px;
+  }
+  .testimonial-sub{
+    text-align:center;
+    font-weight:700;
+    color:var(--gold-light);
+    margin-bottom:10px;
+    font-size:0.95rem;
+  }
+  .benefits{
+    list-style:none;
+    padding:0;
+    margin:0 0 22px;
+  }
+  .benefits li{
+    padding:8px 0;
+    font-size:1rem;
+    display:flex;
+    gap:10px;
+  }
+  .price-box{
+    background:var(--cream-2);
+    border:2px solid var(--terracotta);
+    border-radius:var(--radius);
+    padding:26px 18px;
+    text-align:center;
+  }
+  .price-box .old{
+    text-decoration:line-through;
+    color:#d32f2f;
+    font-weight:700;
+    font-size:1.2rem;
+  }
+  .price-box .label{
+    font-weight:700;
+    margin:4px 0;
+  }
+  .price-box .price{
+    font-size:2.4rem;
+    font-weight:900;
+    color:var(--green-dark);
+    margin:4px 0 18px;
+  }
+  .cta-btn{
+    display:block;
+    width:100%;
+    background:var(--green);
+    color:#fff;
+    text-align:center;
+    font-weight:800;
+    font-size:1.05rem;
+    padding:16px;
+    border-radius:999px;
+    text-decoration:none;
+    border:none;
+    cursor:pointer;
+  }
+  .cta-btn:active{background:var(--green-dark);}
+  .faq-wrap{
+    background:var(--brown-dark);
+  }
+  details{
+    background:var(--brown-mid);
+    border:1px solid var(--gold);
+    border-radius:14px;
+    margin-bottom:14px;
+    padding:14px 16px;
+    color:var(--text-light);
+  }
+  summary{
+    font-weight:800;
+    color:var(--gold-light);
+    cursor:pointer;
+    list-style:none;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"+";
+    float:right;
+    font-size:1.3rem;
+  }
+  details[open] summary::after{
+    content:"–";
+  }
+  details p{
+    margin-top:10px;
+    font-size:0.92rem;
+    color:#f0e3d4;
+  }
+  .final-cta{
+    text-align:center;
+  }
+  .final-cta h3{
+    color:var(--gold-light);
+  }
+  .whats-btn{
+    display:block;
+    background:#25D366;
+    color:#fff;
+    text-align:center;
+    font-weight:800;
+    padding:16px;
+    border-radius:14px;
+    text-decoration:none;
+    margin-top:14px;
+  }
+  .quote{
+    font-style:italic;
+    text-align:center;
+    color:var(--gold-light);
+    font-size:0.95rem;
+    margin-top:18px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <section>
+    <div class="badge-box">
+      <h1>Cansada de não saber o que cozinhar?</h1>
+    </div>
+    <p class="sub">100 receitas de culinária e pastelaria, prontas no seu celular, para nunca mais ficar sem ideias na hora de cozinhar.</p>
+
+    <img src="images/capa-ebook.png" alt="Capa do ebook +100 Receitas de Culinária e Pastelaria" style="width:100%; border-radius:var(--radius); margin:18px 0; display:block;">
+  </section>
+
+  <!-- O QUE VAI ENCONTRAR -->
+  <section>
+    <div class="section-title">Veja tudo o que vai encontrar no ebook</div>
+    <p>Um ebook digital completo e direto ao ponto, com 100 receitas organizadas por categoria, para nunca mais ficar sem ideia na hora de cozinhar.</p>
+    <ul class="category-list">
+      <li>25 bolos fofinhos para o dia a dia e para festas</li>
+      <li>20 doces e sobremesas</li>
+      <li>25 salgados, pães e lanches</li>
+      <li>15 marmitas e refeições completas</li>
+      <li>15 extras: pastelaria, bases, bebidas e pequeno-almoço</li>
+    </ul>
+    <div class="pill-wrap"><span class="pill">📑 Índice clicável</span></div>
+
+    <img src="images/indice.jpg" alt="Índice do ebook de receitas" style="width:72%; max-width:300px; border-radius:14px; margin:18px auto; display:block; border:2px solid var(--terracotta);">
+  </section>
+
+  <!-- AMOSTRAS DO CONTEÚDO -->
+  <section class="dark">
+    <div class="section-title" style="background:var(--terracotta); color:#fff; border-color:var(--gold);">Dê uma espreitada por dentro</div>
+    <p style="color:#f0e3d4;">Cada receita traz tempo de preparo, quantas porções rende e o passo a passo explicado de forma simples.</p>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:14px 0;">
+      <img src="images/receita-bolo-chocolate.jpg" alt="Receita de Bolo de chocolate fofinho" style="width:100%; border-radius:10px; display:block;">
+      <img src="images/receita-brigadeiro.jpg" alt="Receita de Brigadeiro" style="width:100%; border-radius:10px; display:block;">
+      <img src="images/receita-frango.jpg" alt="Receita de Frango grelhado com arroz e feijão" style="width:100%; border-radius:10px; display:block;">
+      <img src="images/medidas-dicas.jpg" alt="Página de medidas e dicas de ouro" style="width:100%; border-radius:10px; display:block;">
+    </div>
+    <a href="https://pay.tutora.co.mz/b8b118dc33574391a010d14edb200971" class="cta-btn" style="margin-top:10px;">QUERO AS 100 RECEITAS POR 297 MT</a>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="mid">
+    <div class="testimonial-label">O que dizem sobre o ebook:</div>
+    <div class="testimonial-sub">Quem já está a usar 👇</div>
+
+    <div style="display:flex; gap:10px; margin:14px 0;">
+      <img src="images/depoimento-1.jpg" alt="Depoimento de cliente no WhatsApp" style="width:50%; border-radius:10px; display:block;">
+      <img src="images/depoimento-2.jpg" alt="Depoimento de cliente no WhatsApp" style="width:50%; border-radius:10px; display:block;">
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section>
+    <h2 style="text-align:center; color:var(--terracotta-dark);">Tudo isso por um investimento acessível</h2>
+    <ul class="benefits">
+      <li>⭐ Acesso imediato após a confirmação do pagamento</li>
+      <li>⭐ Leitura pelo celular, tablet ou computador</li>
+      <li>⭐ Conteúdo prático e direto ao ponto</li>
+      <li>⭐ 100 receitas organizadas por categoria</li>
+      <li>⭐ Pode imprimir o PDF e ter o material também em papel</li>
+    </ul>
+
+    <div class="price-box">
+      <div class="old">DE 597 MT</div>
+      <div class="label">POR APENAS</div>
+      <div class="price">297 MT</div>
+      <a href="https://pay.tutora.co.mz/b8b118dc33574391a010d14edb200971" class="cta-btn">QUERO AS 100 RECEITAS AGORA</a>
+    </div>
+  </section>
+
+  <!-- GARANTIA -->
+  <section class="dark" style="text-align:center;">
+    <img src="images/selo-garantia-v2.png" alt="Selo de garantia de 7 dias" style="width:160px; margin:0 auto 14px; display:block;">
+    <h3 style="color:var(--gold-light);">Garantia de 7 dias</h3>
+    <p style="color:#f0e3d4;">Se o conteúdo não atender as suas expectativas, pode solicitar o reembolso dentro do prazo.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-wrap">
+    <div class="section-title" style="background:var(--gold-light);">Perguntas frequentes</div>
+
+    <details>
+      <summary>Como e quando recebo o acesso ao ebook? (PDF)</summary>
+      <p>A liberação é imediata logo após a confirmação do pagamento. Você recebe o link de acesso para fazer o download e já pode começar a usar.</p>
+    </details>
+
+    <details>
+      <summary>É recomendado para quem está começando a cozinhar?</summary>
+      <p>Sim. As receitas são explicadas de forma simples e prática, pensadas também para quem ainda não tem muita experiência na cozinha.</p>
+    </details>
+
+    <details>
+      <summary>Posso ler o ebook pelo celular ou tablet?</summary>
+      <p>Sim. O formato digital em PDF foi feito para leitura tanto no celular como em computadores e tablets.</p>
+    </details>
+
+    <details>
+      <summary>Por quanto tempo terei acesso ao ebook?</summary>
+      <p>O acesso é vitalício. Depois de baixado, o arquivo é seu para sempre, podendo consultar sempre que quiser.</p>
+    </details>
+
+    <details>
+      <summary>Quantas receitas e páginas tem o ebook?</summary>
+      <p>São 100 receitas de culinária e pastelaria, entre bolos, doces, salgados, marmitas e extras.</p>
+    </details>
+
+    <details>
+      <summary>Se eu tiver problemas para baixar ou acessar o ebook?</summary>
+      <p>Não se preocupe. Se tiver qualquer dificuldade, basta entrar em contato pelo WhatsApp que a nossa equipe ajuda a resolver.</p>
+    </details>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="dark final-cta">
+    <h3>Ficou com alguma dúvida ou quer garantir já o seu material?</h3>
+    <a href="https://wa.me/258875967767" class="whats-btn">FALAR NO WHATSAPP</a>
+    <p class="quote">"Às vezes, não precisamos de uma cozinha nova... só precisamos de novas ideias."</p>
+  </section>
+
+</div>
+</body>
+</html>
